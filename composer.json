@@ -1,0 +1,27 @@
+{
+  "name": "stacksjs/php-spreadsheets",
+  "description": "CSV and xlsx, written by hand, with no dependencies and no extensions.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://github.com/stacksjs/php-spreadsheets",
+  "keywords": ["spreadsheet", "csv", "xlsx", "excel", "export"],
+  "authors": [
+    { "name": "Chris Breuer" }
+  ],
+  "require": {
+    "php": "^8.2"
+  },
+  "autoload": {
+    "psr-4": {
+      "Stacks\\Spreadsheets\\": "src/"
+    }
+  },
+  "scripts": {
+    "test": "@php tests/run.php"
+  },
+  "config": {
+    "sort-packages": true
+  },
+  "minimum-stability": "stable",
+  "prefer-stable": true
+}
